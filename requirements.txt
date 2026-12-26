@@ -1,11 +1,24 @@
+# API extraction
 requests==2.34.2
+
+# Data processing and numerical analysis
 pandas==3.1.0
 numpy==2.5.4
+
+# Data validation
 pydantic==2.14.2
+
+# Exploratory data analysis and visualization
 matplotlib==3.11.2
 seaborn==0.13.2
 plotly==7.1.0
+
+# Interactive dashboard
 streamlit==1.66.1
+
+# Jupyter notebook environment
 jupyterlab==4.6.5
 ipykernel==7.4.0
+
+# Automated testing
 pytest==9.2.0
