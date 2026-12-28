@@ -32,6 +32,15 @@ EXPECTED_RECORDS = 1500    # how many advisories the extraction asks for
 
 
 def run_complete_pipeline(refresh=False):
+    """
+    Execute the complete four-stage ETL pipeline.
+
+    By default, an existing raw dataset is reused to avoid unnecessary
+    GitHub API requests. Pass refresh=True to download fresh data.
+
+    Fresh data replaces the existing raw dataset only after the
+    expected number of records has been downloaded successfully.
+    """
     print("=" * 50)
     print("STARTING ADVISORYLENS MASTER ETL PIPELINE")
     print("=" * 50)
