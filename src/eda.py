@@ -96,9 +96,11 @@ def save_figure(fig, filename):
 
 
 def explode_multi(frame, column):
-    """
-    Turn a column such as "npm, pip" into one row per value, so multi-value
-    fields (ecosystem, package, CWE) are counted correctly.
+        """
+    Split comma-separated values into separate rows for accurate counting.
+
+    The original DataFrame remains unchanged because this function works
+    on a copy. Missing values are excluded before the column is split.
     """
     out = frame.dropna(subset=[column]).copy()
     out[column] = out[column].str.split(", ")
