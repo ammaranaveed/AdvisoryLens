@@ -345,7 +345,7 @@ More charts (`ecosystem_analysis.png`, `ecosystem_severity.png`, `cvss_distribut
 - Collect a longer time range (for example with date-filtered API requests) to study trends over months or years.
 - Normalise counts using package download statistics.
 - Add scheduled refreshes of the pipeline.
-- Deploy the dashboard so it can be used without installing Python.
+- Improve deployment monitoring and add automated health checks for the hosted dashboard.
 
 ## 15. Data Source
 
