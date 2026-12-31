@@ -15,3 +15,11 @@ __pycache__/
 Thumbs.db
 .vscode/
 .idea/
+
+# Environment variables (keep secrets local)
+.env
+.env.local
+.env.*.local
+
+# Keep the template file
+!.env.example
